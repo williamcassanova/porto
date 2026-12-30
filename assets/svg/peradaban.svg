@@ -1,0 +1,92 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <title>Peradaban Civilization Simulation</title>
+  <desc>Biologically inspired civilization simulation with terrain, ecology, and neural agents</desc>
+
+  <!-- Terrain base -->
+  <g class="terrain">
+    <path d="M 0 200 Q 50 180, 100 190 T 200 185 T 300 195 T 400 200 L 400 300 L 0 300 Z"
+          fill="none" stroke="#111" stroke-width="1.5"/>
+    <path d="M 0 220 Q 60 210, 120 215 T 240 210 T 360 220 T 400 225"
+          fill="none" stroke="#111" stroke-width="1" opacity="0.4"/>
+  </g>
+
+  <!-- Mountains/Hills -->
+  <g class="mountains" stroke="#111" stroke-width="1.5" fill="none">
+    <path d="M 60 200 L 80 160 L 100 190"/>
+    <path d="M 150 190 L 180 140 L 210 185"/>
+    <path d="M 280 195 L 300 170 L 320 195"/>
+  </g>
+
+  <!-- Ecosystem zones -->
+  <g class="zones" stroke="#111" stroke-width="1" stroke-dasharray="3,3" opacity="0.3">
+    <circle cx="80" cy="175" r="40" fill="none"/>
+    <circle cx="180" cy="165" r="50" fill="none"/>
+    <circle cx="300" cy="180" r="45" fill="none"/>
+  </g>
+
+  <!-- Structures -->
+  <g class="structures" stroke="#111" stroke-width="1.5" fill="none">
+    <!-- Settlement 1 -->
+    <rect x="140" y="183" width="12" height="12"/>
+    <line x1="146" y1="183" x2="146" y2="175"/>
+
+    <!-- Settlement 2 -->
+    <rect x="260" y="193" width="12" height="12"/>
+    <line x1="266" y1="193" x2="266" y2="185"/>
+
+    <!-- Settlement 3 -->
+    <rect x="320" y="188" width="10" height="10"/>
+  </g>
+
+  <!-- Agent nodes -->
+  <g class="agents">
+    <circle cx="80" cy="180" r="4" fill="#111" opacity="0.6"/>
+    <circle cx="95" cy="185" r="4" fill="#111" opacity="0.4"/>
+    <circle cx="180" cy="160" r="4" fill="#111" opacity="0.6"/>
+    <circle cx="200" cy="170" r="4" fill="#111" opacity="0.4"/>
+    <circle cx="300" cy="175" r="4" fill="#111" opacity="0.6"/>
+    <circle cx="285" cy="182" r="4" fill="#111" opacity="0.4"/>
+  </g>
+
+  <!-- Connection paths -->
+  <g class="paths" stroke="#111" stroke-width="0.5" opacity="0.2">
+    <path d="M 80 180 Q 110 182, 146 186" fill="none"/>
+    <path d="M 152 189 Q 200 185, 266 193" fill="none"/>
+    <path d="M 272 195 Q 295 190, 320 192" fill="none"/>
+  </g>
+
+  <!-- Resource indicators -->
+  <g class="resources" font-family="monospace" font-size="8" fill="#999">
+    <circle cx="60" cy="195" r="2" fill="#999"/>
+    <circle cx="130" cy="200" r="2" fill="#999"/>
+    <circle cx="240" cy="205" r="2" fill="#999"/>
+    <circle cx="340" cy="200" r="2" fill="#999"/>
+  </g>
+
+  <!-- Sky elements -->
+  <g class="sky" stroke="#111" stroke-width="1" opacity="0.2">
+    <circle cx="350" cy="40" r="20" fill="none"/>
+    <path d="M 60 60 Q 80 55, 100 60 Q 120 65, 140 60" fill="none"/>
+  </g>
+
+  <!-- Grid overlay -->
+  <g class="grid" stroke="#111" stroke-width="0.3" opacity="0.1">
+    <line x1="0" y1="150" x2="400" y2="150"/>
+    <line x1="0" y1="180" x2="400" y2="180"/>
+    <line x1="0" y1="210" x2="400" y2="210"/>
+    <line x1="100" y1="130" x2="100" y2="300"/>
+    <line x1="200" y1="130" x2="200" y2="300"/>
+    <line x1="300" y1="130" x2="300" y2="300"/>
+  </g>
+
+  <!-- Data panel -->
+  <g class="data-panel" font-family="monospace" font-size="9" fill="#111">
+    <rect x="10" y="10" width="120" height="60" fill="none" stroke="#111" stroke-width="1"/>
+    <text x="20" y="25">POPULATION: 847</text>
+    <text x="20" y="40">RESOURCES: 2.4K</text>
+    <text x="20" y="55">GENERATION: 142</text>
+  </g>
+
+  <!-- Architecture label -->
+  <text x="20" y="285" font-family="monospace" font-size="10" fill="#999">PERADABAN SIM</text>
+</svg>

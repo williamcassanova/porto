@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projects by Jimi Saputera - AI, systems engineering, simulation, and entrepreneurship.">
+  <title>Projects - Jimi Saputera</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+    <symbol id="icon-menu" viewBox="0 0 24 24">
+      <line x1="3" y1="6" x2="21" y2="6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <line x1="3" y1="12" x2="21" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <line x1="3" y1="18" x2="21" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24">
+      <line x1="18" y1="6" x2="6" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <line x1="6" y1="6" x2="18" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-arrow-right" viewBox="0 0 24 24">
+      <line x1="5" y1="12" x2="19" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <polyline points="12 5 19 12 12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </symbol>
+  </svg>
+
+  <nav>
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">Jimi Saputera</a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" data-translate="nav.home">Home</a></li>
+        <li><a href="projects.html" data-translate="nav.projects">Projects</a></li>
+        <li><a href="research.html" data-translate="nav.research">Research</a></li>
+        <li><a href="about.html" data-translate="nav.about">About</a></li>
+        <li><a href="contact.html" data-translate="nav.contact">Contact</a></li>
+        <li class="lang-switcher">
+          <button data-lang="en" class="active">EN</button>
+          <span>/</span>
+          <button data-lang="id">ID</button>
+        </li>
+      </ul>
+
+      <div class="nav-actions">
+        <div class="lang-switcher">
+          <button data-lang="en" class="active">EN</button>
+          <span>/</span>
+          <button data-lang="id">ID</button>
+        </div>
+      </div>
+
+      <button class="mobile-menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <svg width="24" height="24"><use href="#icon-menu"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <section style="padding-top: var(--space-xl);">
+    <div class="container">
+      <div class="fade-in">
+        <h1 data-translate="projects.heading">Projects</h1>
+        <p class="text-secondary" style="font-size: 1.125rem; margin-top: var(--space-sm); max-width: 60ch;" data-translate="projects.description">
+          Explorations across AI, systems engineering, simulation, and entrepreneurship.
+        </p>
+      </div>
+
+      <div class="filters fade-in" style="margin-top: var(--space-lg);">
+        <button class="filter-btn active" data-filter="all" data-translate="projects.filters.all">All</button>
+        <button class="filter-btn" data-filter="ai" data-translate="projects.filters.ai">AI & Intelligence</button>
+        <button class="filter-btn" data-filter="systems" data-translate="projects.filters.systems">Systems Engineering</button>
+        <button class="filter-btn" data-filter="simulation" data-translate="projects.filters.simulation">Simulation</button>
+        <button class="filter-btn" data-filter="entrepreneurship" data-translate="projects.filters.entrepreneurship">Entrepreneurship</button>
+      </div>
+
+      <div class="project-grid" style="margin-top: var(--space-lg);">
+        <!-- XXQ Neuro Lab -->
+        <article class="project-grid-item" data-category="ai" id="neuro-lab">
+          <div class="project-grid-visual">
+            <img src="assets/svg/neuro-lab.svg" alt="Neural Network Architecture">
+          </div>
+          <div class="project-meta">
+            <span class="metadata">AI & INTELLIGENCE</span>
+            <span class="status-badge status-active" data-translate="projects.status.active">ACTIVE</span>
+          </div>
+          <h3>XXQ Neuro Lab</h3>
+          <p class="text-secondary">
+            Neural network experimentation exploring Leaky Integrate-and-Fire neurons, Spike-Timing-Dependent
+            Plasticity, and biologically-inspired learning mechanisms. Research implementation with documented
+            test results on training and held-out validation sets.
+          </p>
+        </article>
+
+        <!-- XXQ Agent Node -->
+        <article class="project-grid-item" data-category="ai" id="agent-node">
+          <div class="project-grid-visual">
+            <img src="assets/svg/agent-node.svg" alt="Agent Node Architecture">
+          </div>
+          <div class="project-meta">
+            <span class="metadata">AI ENGINEERING</span>
+            <span class="status-badge status-research" data-translate="projects.status.research">RESEARCH</span>
+          </div>
+          <h3>XXQ Agent Node</h3>
+          <p class="text-secondary">
+            Autonomous coding agent experimentation exploring agent architectures, decision processes,
+            and intelligent system design. Research into autonomous software development agents.
+          </p>
+        </article>
+
+        <!-- XXQ Transcore -->
+        <article class="project-grid-item" data-category="systems" id="transcore">
+          <div class="project-grid-visual">
+            <img src="assets/svg/transcore.svg" alt="Systems Engineering">
+          </div>
+          <div class="project-meta">
+            <span class="metadata">SYSTEMS ENGINEERING</span>
+            <span class="status-badge status-research" data-translate="projects.status.research">RESEARCH</span>
+          </div>
+          <h3>XXQ Transcore</h3>
+          <p class="text-secondary">
+            Runtime and binary compatibility research exploring PT_INTERP mechanisms, execution layer
+            interactions, and low-level system architecture. Systems-level experimentation in runtime design.
+          </p>
+        </article>
+
+        <!-- XXQ Runtime -->
+        <article class="project-grid-item" data-category="systems" id="runtime">
+          <div class="project-grid-visual">
+            <img src="assets/svg/runtime.svg" alt="Runtime Execution">
+          </div>
+          <div class="project-meta">
+            <span class="metadata">SYSTEMS ENGINEERING</span>
+            <span class="status-badge status-research" data-translate="projects.status.research">RESEARCH</span>
+          </div>
+          <h3>XXQ Runtime</h3>
+          <p class="text-secondary">
+            Runtime execution experiments exploring execution environments, compatibility layers,
+            and system-level computational architecture. Low-level systems research and experimentation.
+          </p>
+        </article>
+
+        <!-- Peradaban -->
+        <article class="project-grid-item" data-category="simulation" id="peradaban">
+          <div class="project-grid-visual">
+            <img src="assets/svg/peradaban.svg" alt="Civilization Simulation">
+          </div>
+          <div class="project-meta">
+            <span class="metadata">COMPUTATIONAL SIMULATION</span>
+            <span class="status-badge status-research" data-translate="projects.status.research">RESEARCH</span>
+          </div>
+          <h3>Peradaban</h3>
+          <p class="text-secondary">
+            Biologically-inspired civilization simulation combining ecology, neural agents, and environmental
+            interactions. Agent-based modeling exploring emergent behaviors, resource dynamics, and complex
+            adaptive systems.
+          </p>
+        </article>
+
+        <!-- Clytie -->
+        <article class="project-grid-item" data-category="entrepreneurship" id="clytie">
+          <div class="project-grid-visual">
+            <img src="assets/svg/clytie.svg" alt="Clytie Venture">
+          </div>
+          <div class="project-meta">
+            <span class="metadata">ENTREPRENEURSHIP</span>
+            <span class="status-badge status-research" data-translate="projects.status.research">RESEARCH</span>
+          </div>
+          <h3>Clytie</h3>
+          <p class="text-secondary">
+            Technology venture exploration focused on software product development. Research and
+            experimentation in building technology ventures and product strategy.
+          </p>
+        </article>
+
+        <!-- Hesperielle -->
+        <article class="project-grid-item" data-category="entrepreneurship" id="hesperielle">
+          <div class="project-grid-visual">
+            <img src="assets/svg/hesperielle.svg" alt="Hesperielle Hospitality">
+          </div>
+          <div class="project-meta">
+            <span class="metadata">HOSPITALITY VENTURE</span>
+            <span class="status-badge status-research" data-translate="projects.status.research">RESEARCH</span>
+          </div>
+          <h3>Hesperielle</h3>
+          <p class="text-secondary">
+            Independent hospitality consultancy exploring hospitality experience design and strategic
+            service development. Research-oriented approach to hospitality innovation.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-info">
+          <h3>Jimi Saputera</h3>
+          <p class="metadata" data-translate="footer.tagline">INDEPENDENT TECHNOLOGY BUILDER</p>
+        </div>
+
+        <div class="footer-nav">
+          <ul class="footer-links">
+            <li><a href="index.html" data-translate="nav.home">Home</a></li>
+            <li><a href="projects.html" data-translate="nav.projects">Projects</a></li>
+            <li><a href="research.html" data-translate="nav.research">Research</a></li>
+            <li><a href="about.html" data-translate="nav.about">About</a></li>
+            <li><a href="contact.html" data-translate="nav.contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <ul class="footer-links">
+            <li><a href="https://github.com/williamcassanova" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="mailto:williamcassanova54@gmail.com">Email</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p data-translate="footer.copyright">&copy; 2026 Jimi Saputera. All rights reserved.</p>
+        <p class="metadata" data-translate="footer.location">INDONESIA</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/translations.js"></script>
+  <script src="assets/js/navigation.js"></script>
+  <script src="assets/js/projects.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    function applyTranslations() {
+      document.querySelectorAll('[data-translate]').forEach(el => {
+        const key = el.getAttribute('data-translate');
+        const value = t(key);
+        if (typeof value === 'string') {
+          el.textContent = value;
+        }
+      });
+    }
+
+    window.addEventListener('languageChanged', applyTranslations);
+    document.addEventListener('DOMContentLoaded', applyTranslations);
+  </script>
+</body>
+</html>

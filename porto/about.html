@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About Jimi Saputera - Independent technology builder exploring software engineering, AI, and entrepreneurship.">
+  <title>About - Jimi Saputera</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+    <symbol id="icon-menu" viewBox="0 0 24 24">
+      <line x1="3" y1="6" x2="21" y2="6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <line x1="3" y1="12" x2="21" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <line x1="3" y1="18" x2="21" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24">
+      <line x1="18" y1="6" x2="6" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <line x1="6" y1="6" x2="18" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+  </svg>
+
+  <nav>
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">Jimi Saputera</a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" data-translate="nav.home">Home</a></li>
+        <li><a href="projects.html" data-translate="nav.projects">Projects</a></li>
+        <li><a href="research.html" data-translate="nav.research">Research</a></li>
+        <li><a href="about.html" data-translate="nav.about">About</a></li>
+        <li><a href="contact.html" data-translate="nav.contact">Contact</a></li>
+        <li class="lang-switcher">
+          <button data-lang="en" class="active">EN</button>
+          <span>/</span>
+          <button data-lang="id">ID</button>
+        </li>
+      </ul>
+
+      <div class="nav-actions">
+        <div class="lang-switcher">
+          <button data-lang="en" class="active">EN</button>
+          <span>/</span>
+          <button data-lang="id">ID</button>
+        </div>
+      </div>
+
+      <button class="mobile-menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <svg width="24" height="24"><use href="#icon-menu"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <section style="padding-top: var(--space-xl);">
+    <div class="container">
+      <div class="fade-in">
+        <h1 data-translate="about.heading">About</h1>
+      </div>
+
+      <div class="profile-section" style="margin-top: var(--space-xl);">
+        <div class="fade-in">
+          <div class="profile-image-placeholder">
+            Profile photograph will be added here
+          </div>
+        </div>
+
+        <div class="fade-in">
+          <p style="font-size: 1.25rem; line-height: 1.6; margin-bottom: var(--space-md);" data-translate="about.intro">
+            I am an independent technology builder interested in understanding how complex systems
+            work and turning ideas into practical implementations.
+          </p>
+
+          <p class="text-secondary" style="font-size: 1.0625rem; line-height: 1.7; margin-bottom: var(--space-md);" data-translate="about.paragraph1">
+            My interests span software engineering, artificial intelligence, computational systems,
+            simulation, and entrepreneurship. I approach projects through experimentation, iterative
+            engineering, and continuous learning.
+          </p>
+
+          <p class="text-secondary" style="font-size: 1.0625rem; line-height: 1.7;" data-translate="about.paragraph2">
+            I work independently, exploring ideas that connect technical depth with practical
+            applications. My background includes neural network research, systems architecture,
+            simulation engineering, and venture development.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="grid">
+        <div class="col-5 col-md-12 fade-in">
+          <h2 data-translate="about.philosophy.heading">Philosophy</h2>
+        </div>
+        <div class="col-7 col-md-12 fade-in">
+          <p class="text-secondary" style="font-size: 1.0625rem; line-height: 1.7;" data-translate="about.philosophy.text">
+            Build with curiosity. Test through experimentation. Learn from iteration.
+            Create systems that work.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background: var(--border);">
+    <div class="container">
+      <div class="fade-in">
+        <h2 data-translate="about.areas.heading" style="margin-bottom: var(--space-md);">Areas of Interest</h2>
+
+        <div class="grid" style="gap: var(--space-md);">
+          <div class="col-6 col-md-12">
+            <ul style="list-style: none; display: flex; flex-direction: column; gap: var(--space-sm);">
+              <li style="display: flex; gap: var(--space-sm);">
+                <span style="color: var(--text-muted);">—</span>
+                <span class="text-secondary">Neural networks and biologically-inspired computation</span>
+              </li>
+              <li style="display: flex; gap: var(--space-sm);">
+                <span style="color: var(--text-muted);">—</span>
+                <span class="text-secondary">Systems architecture and runtime engineering</span>
+              </li>
+              <li style="display: flex; gap: var(--space-sm);">
+                <span style="color: var(--text-muted);">—</span>
+                <span class="text-secondary">Agent-based modeling and simulation</span>
+              </li>
+            </ul>
+          </div>
+          <div class="col-6 col-md-12">
+            <ul style="list-style: none; display: flex; flex-direction: column; gap: var(--space-sm);">
+              <li style="display: flex; gap: var(--space-sm);">
+                <span style="color: var(--text-muted);">—</span>
+                <span class="text-secondary">Software product development</span>
+              </li>
+              <li style="display: flex; gap: var(--space-sm);">
+                <span style="color: var(--text-muted);">—</span>
+                <span class="text-secondary">Technology entrepreneurship</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="grid">
+        <div class="col-5 col-md-12 fade-in">
+          <h2 data-translate="about.approach.heading">Approach</h2>
+        </div>
+        <div class="col-7 col-md-12 fade-in">
+          <p class="text-secondary" style="font-size: 1.0625rem; line-height: 1.7;" data-translate="about.approach.text">
+            Start with questions. Build experiments. Document findings. Iterate based on evidence.
+            Ship working systems.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-dark">
+    <div class="container">
+      <div class="contact-content fade-in">
+        <h2>Let's connect</h2>
+        <p style="font-size: 1.125rem; margin-top: var(--space-md);">
+          Open to collaborations and conversations about technology, research, and building.
+        </p>
+        <a href="contact.html" class="btn" style="margin-top: var(--space-lg);">Get In Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-info">
+          <h3>Jimi Saputera</h3>
+          <p class="metadata" data-translate="footer.tagline">INDEPENDENT TECHNOLOGY BUILDER</p>
+        </div>
+
+        <div class="footer-nav">
+          <ul class="footer-links">
+            <li><a href="index.html" data-translate="nav.home">Home</a></li>
+            <li><a href="projects.html" data-translate="nav.projects">Projects</a></li>
+            <li><a href="research.html" data-translate="nav.research">Research</a></li>
+            <li><a href="about.html" data-translate="nav.about">About</a></li>
+            <li><a href="contact.html" data-translate="nav.contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <ul class="footer-links">
+            <li><a href="https://github.com/williamcassanova" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="mailto:williamcassanova54@gmail.com">Email</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p data-translate="footer.copyright">&copy; 2026 Jimi Saputera. All rights reserved.</p>
+        <p class="metadata" data-translate="footer.location">INDONESIA</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/translations.js"></script>
+  <script src="assets/js/navigation.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    function applyTranslations() {
+      document.querySelectorAll('[data-translate]').forEach(el => {
+        const key = el.getAttribute('data-translate');
+        const value = t(key);
+        if (typeof value === 'string') {
+          el.textContent = value;
+        }
+      });
+    }
+
+    window.addEventListener('languageChanged', applyTranslations);
+    document.addEventListener('DOMContentLoaded', applyTranslations);
+  </script>
+</body>
+</html>

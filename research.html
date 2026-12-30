@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Research and experiments by Jimi Saputera in neural systems, runtime engineering, and computational architecture.">
+  <title>Research - Jimi Saputera</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+    <symbol id="icon-menu" viewBox="0 0 24 24">
+      <line x1="3" y1="6" x2="21" y2="6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <line x1="3" y1="12" x2="21" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <line x1="3" y1="18" x2="21" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24">
+      <line x1="18" y1="6" x2="6" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <line x1="6" y1="6" x2="18" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+  </svg>
+
+  <nav>
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">Jimi Saputera</a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" data-translate="nav.home">Home</a></li>
+        <li><a href="projects.html" data-translate="nav.projects">Projects</a></li>
+        <li><a href="research.html" data-translate="nav.research">Research</a></li>
+        <li><a href="about.html" data-translate="nav.about">About</a></li>
+        <li><a href="contact.html" data-translate="nav.contact">Contact</a></li>
+        <li class="lang-switcher">
+          <button data-lang="en" class="active">EN</button>
+          <span>/</span>
+          <button data-lang="id">ID</button>
+        </li>
+      </ul>
+
+      <div class="nav-actions">
+        <div class="lang-switcher">
+          <button data-lang="en" class="active">EN</button>
+          <span>/</span>
+          <button data-lang="id">ID</button>
+        </div>
+      </div>
+
+      <button class="mobile-menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <svg width="24" height="24"><use href="#icon-menu"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <section style="padding-top: var(--space-xl);">
+    <div class="container">
+      <div class="fade-in">
+        <h1 data-translate="research.heading">Research & Experiments</h1>
+        <p class="text-secondary" style="font-size: 1.125rem; margin-top: var(--space-sm); max-width: 60ch;" data-translate="research.description">
+          Technical exploration in neural systems, runtime engineering, and computational architecture.
+        </p>
+      </div>
+
+      <div class="research-list" style="margin-top: var(--space-xl);">
+        <!-- Neural Network Research -->
+        <article class="research-entry fade-in">
+          <div class="project-meta">
+            <span class="metadata">NEURAL SYSTEMS</span>
+          </div>
+          <h2 class="research-title">Biologically-Inspired Neural Networks</h2>
+          <p class="research-objective">
+            Exploring spiking neural network architectures using Leaky Integrate-and-Fire neurons
+            and Spike-Timing-Dependent Plasticity learning mechanisms.
+          </p>
+
+          <div class="research-details">
+            <div class="research-detail">
+              <h4 data-translate="research.objective">OBJECTIVE</h4>
+              <p class="text-secondary">
+                Investigate biologically-plausible learning mechanisms in artificial neural networks.
+                Study temporal dynamics, spike timing, and plasticity in neural computation.
+              </p>
+            </div>
+
+            <div class="research-detail">
+              <h4 data-translate="research.direction">TECHNICAL DIRECTION</h4>
+              <p class="text-secondary">
+                Implementation of LIF neuron models, STDP learning rules, network architectures,
+                and training protocols. Testing on classification tasks with documented results.
+              </p>
+            </div>
+
+            <div class="research-detail">
+              <h4 data-translate="research.progress">CURRENT PROGRESS</h4>
+              <p class="text-secondary">
+                Functional implementation with training and validation testing. Exploration of
+                hyperparameter effects, network topologies, and learning dynamics.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Runtime Systems Research -->
+        <article class="research-entry fade-in">
+          <div class="project-meta">
+            <span class="metadata">SYSTEMS ARCHITECTURE</span>
+          </div>
+          <h2 class="research-title">Runtime Architecture & Binary Compatibility</h2>
+          <p class="research-objective">
+            Investigating runtime execution layers, interpreter mechanisms, and binary compatibility
+            across system architectures.
+          </p>
+
+          <div class="research-details">
+            <div class="research-detail">
+              <h4 data-translate="research.objective">OBJECTIVE</h4>
+              <p class="text-secondary">
+                Understand low-level runtime mechanisms, execution layer interactions, and
+                cross-platform compatibility challenges in systems engineering.
+              </p>
+            </div>
+
+            <div class="research-detail">
+              <h4 data-translate="research.direction">TECHNICAL DIRECTION</h4>
+              <p class="text-secondary">
+                Exploration of PT_INTERP mechanisms, dynamic linking, loader behavior, and
+                runtime environment configuration. Systems-level experimentation.
+              </p>
+            </div>
+
+            <div class="research-detail">
+              <h4 data-translate="research.challenges">CHALLENGES</h4>
+              <p class="text-secondary">
+                Platform-specific behavior, compatibility layer design, and runtime overhead
+                analysis. Balancing portability with performance.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Agent-Based Systems -->
+        <article class="research-entry fade-in">
+          <div class="project-meta">
+            <span class="metadata">AUTONOMOUS SYSTEMS</span>
+          </div>
+          <h2 class="research-title">Autonomous Agent Architectures</h2>
+          <p class="research-objective">
+            Researching autonomous agent design, decision-making processes, and intelligent
+            system architectures for software development agents.
+          </p>
+
+          <div class="research-details">
+            <div class="research-detail">
+              <h4 data-translate="research.objective">OBJECTIVE</h4>
+              <p class="text-secondary">
+                Design architectures for autonomous coding agents capable of planning,
+                implementation, and verification with minimal human intervention.
+              </p>
+            </div>
+
+            <div class="research-detail">
+              <h4 data-translate="research.direction">TECHNICAL DIRECTION</h4>
+              <p class="text-secondary">
+                Agent architecture patterns, task decomposition strategies, context management,
+                and autonomous decision frameworks for software engineering tasks.
+              </p>
+            </div>
+
+            <div class="research-detail">
+              <h4 data-translate="research.progress">CURRENT PROGRESS</h4>
+              <p class="text-secondary">
+                Early-stage experimentation with agent architectures and autonomous workflow
+                patterns. Exploring agent communication and coordination mechanisms.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Computational Simulation -->
+        <article class="research-entry fade-in">
+          <div class="project-meta">
+            <span class="metadata">SIMULATION SYSTEMS</span>
+          </div>
+          <h2 class="research-title">Complex Adaptive System Simulation</h2>
+          <p class="research-objective">
+            Developing agent-based simulation frameworks for modeling emergent behaviors in
+            ecological and civilization systems.
+          </p>
+
+          <div class="research-details">
+            <div class="research-detail">
+              <h4 data-translate="research.objective">OBJECTIVE</h4>
+              <p class="text-secondary">
+                Create simulation environments that model complex interactions between agents,
+                resources, and environmental factors. Study emergent patterns.
+              </p>
+            </div>
+
+            <div class="research-detail">
+              <h4 data-translate="research.direction">TECHNICAL DIRECTION</h4>
+              <p class="text-secondary">
+                Agent-based modeling, neural agent controllers, resource dynamics, environmental
+                systems, and emergent behavior analysis in multi-agent systems.
+              </p>
+            </div>
+
+            <div class="research-detail">
+              <h4 data-translate="research.challenges">CHALLENGES</h4>
+              <p class="text-secondary">
+                Balancing simulation complexity with computational efficiency. Modeling
+                realistic agent behaviors while maintaining interpretable system dynamics.
+              </p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-info">
+          <h3>Jimi Saputera</h3>
+          <p class="metadata" data-translate="footer.tagline">INDEPENDENT TECHNOLOGY BUILDER</p>
+        </div>
+
+        <div class="footer-nav">
+          <ul class="footer-links">
+            <li><a href="index.html" data-translate="nav.home">Home</a></li>
+            <li><a href="projects.html" data-translate="nav.projects">Projects</a></li>
+            <li><a href="research.html" data-translate="nav.research">Research</a></li>
+            <li><a href="about.html" data-translate="nav.about">About</a></li>
+            <li><a href="contact.html" data-translate="nav.contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <ul class="footer-links">
+            <li><a href="https://github.com/williamcassanova" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="mailto:williamcassanova54@gmail.com">Email</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p data-translate="footer.copyright">&copy; 2026 Jimi Saputera. All rights reserved.</p>
+        <p class="metadata" data-translate="footer.location">INDONESIA</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/translations.js"></script>
+  <script src="assets/js/navigation.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    function applyTranslations() {
+      document.querySelectorAll('[data-translate]').forEach(el => {
+        const key = el.getAttribute('data-translate');
+        const value = t(key);
+        if (typeof value === 'string') {
+          el.textContent = value;
+        }
+      });
+    }
+
+    window.addEventListener('languageChanged', applyTranslations);
+    document.addEventListener('DOMContentLoaded', applyTranslations);
+  </script>
+</body>
+</html>

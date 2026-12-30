@@ -1,0 +1,67 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <title>Clytie Venture Identity</title>
+  <desc>Minimal geometric venture identity with elegant architectural composition</desc>
+
+  <!-- Primary geometric form -->
+  <g class="primary-form">
+    <circle cx="200" cy="150" r="80" fill="none" stroke="#111" stroke-width="2"/>
+    <circle cx="200" cy="150" r="60" fill="none" stroke="#111" stroke-width="1"/>
+    <circle cx="200" cy="150" r="40" fill="none" stroke="#111" stroke-width="1"/>
+  </g>
+
+  <!-- Radial divisions -->
+  <g class="radial-lines" stroke="#111" stroke-width="0.5" opacity="0.4">
+    <line x1="200" y1="70" x2="200" y2="110"/>
+    <line x1="200" y1="190" x2="200" y2="230"/>
+    <line x1="120" y1="150" x2="160" y2="150"/>
+    <line x1="240" y1="150" x2="280" y2="150"/>
+
+    <line x1="143" y1="93" x2="171" y2="121"/>
+    <line x1="229" y1="179" x2="257" y2="207"/>
+    <line x1="257" y1="93" x2="229" y2="121"/>
+    <line x1="171" y1="179" x2="143" y2="207"/>
+  </g>
+
+  <!-- Central mark -->
+  <g class="central-mark">
+    <circle cx="200" cy="150" r="8" fill="#111"/>
+    <circle cx="200" cy="150" r="4" fill="#FFF"/>
+  </g>
+
+  <!-- Orbital elements -->
+  <g class="orbital" stroke="#111" stroke-width="1" fill="none" opacity="0.3">
+    <circle cx="200" cy="150" r="100" stroke-dasharray="4,8"/>
+    <circle cx="200" cy="150" r="120" stroke-dasharray="2,12"/>
+  </g>
+
+  <!-- Nodes on orbits -->
+  <g class="nodes" fill="#111">
+    <circle cx="200" cy="50" r="3" opacity="0.6"/>
+    <circle cx="280" cy="150" r="3" opacity="0.6"/>
+    <circle cx="200" cy="250" r="3" opacity="0.6"/>
+    <circle cx="120" cy="150" r="3" opacity="0.6"/>
+  </g>
+
+  <!-- Corner accent marks -->
+  <g class="corner-marks" stroke="#111" stroke-width="1">
+    <line x1="40" y1="40" x2="60" y2="40"/>
+    <line x1="40" y1="40" x2="40" y2="60"/>
+
+    <line x1="360" y1="40" x2="340" y2="40"/>
+    <line x1="360" y1="40" x2="360" y2="60"/>
+
+    <line x1="40" y1="260" x2="60" y2="260"/>
+    <line x1="40" y1="260" x2="40" y2="240"/>
+
+    <line x1="360" y1="260" x2="340" y2="260"/>
+    <line x1="360" y1="260" x2="360" y2="240"/>
+  </g>
+
+  <!-- Typography -->
+  <g class="typography" font-family="serif" fill="#111">
+    <text x="200" y="285" font-size="18" text-anchor="middle" letter-spacing="4">CLYTIE</text>
+  </g>
+
+  <!-- Subtitle -->
+  <text x="200" y="30" font-family="monospace" font-size="9" fill="#999" text-anchor="middle">TECHNOLOGY VENTURE</text>
+</svg>
